@@ -186,7 +186,7 @@ auto get_video_caps(vk::raii::PhysicalDevice & phys_dev)
 	        vk::VideoEncodeUsageInfoKHR{
 	                .videoUsageHints = vk::VideoEncodeUsageFlagBitsKHR::eStreaming,
 	                .videoContentHints = vk::VideoEncodeContentFlagBitsKHR::eRendered,
-	                .tuningMode = vk::VideoEncodeTuningModeKHR::eUltraLowLatency,
+	                .tuningMode = vk::VideoEncodeTuningModeKHR::eHighQuality,
 	        }};
 
 	try
